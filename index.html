@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>Nundor: War Strategy — armies, spies and castle sieges</title>
+<meta name="description" content="Nundor is a real-time war strategy game for iPhone. Build your town, train an army, send spies and take the enemy banners. One battle takes 5 to 10 minutes. Play offline or online with friends.">
+<meta property="og:title" content="Nundor: War Strategy">
+<meta property="og:description" content="Nundor is a real-time war strategy game for iPhone. Build your town, train an army, send spies and take the enemy banners. One battle takes 5 to 10 minutes. Play offline or online with friends.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0d1424">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nundor: War Strategy">
+<meta property="og:image" content="https://samgevorgyan1.github.io/nundor/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:image" content="https://samgevorgyan1.github.io/nundor/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://samgevorgyan1.github.io/nundor/">
+<link rel="alternate" hreflang="ru" href="https://samgevorgyan1.github.io/nundor/ru/">
+<link rel="alternate" hreflang="hy" href="https://samgevorgyan1.github.io/nundor/hy/">
+<link rel="alternate" hreflang="x-default" href="https://samgevorgyan1.github.io/nundor/">
+<link rel="icon" href="/nundor/img/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/nundor/img/apple-touch-icon.png">
+<link rel="preload" href="/nundor/fonts/NundorTitle.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="/nundor/css/site.css?v=9bccc5df">
+<link rel="stylesheet" href="/nundor/css/icons.css?v=9bccc5df">
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav" id="top">
+  <div class="nav__in">
+    <a class="brand" href="/nundor/" aria-label="Nundor home">
+      <img src="/nundor/img/icon.png" alt="" width="36" height="36">
+      <span>NUNDOR</span>
+    </a>
+    <nav class="nav__links" id="navlinks" aria-label="Main">
+      <a href="/nundor/how-to-play.html">How to play</a>
+      <a href="/nundor/modes.html">Modes</a>
+      <a href="/nundor/armoury.html">Armoury</a>
+      <a href="/nundor/#films">Films</a>
+      <a href="/nundor/support.html">Support</a>
+      <div class="langs langs--menu"><a href="/nundor/" lang="en" aria-current="true">EN</a><a href="/nundor/ru/" lang="ru">RU</a><a href="/nundor/hy/" lang="hy">ՀԱՅ</a></div>
+    </nav>
+    <div class="langs langs--bar" aria-label="Language"><a href="/nundor/" lang="en" aria-current="true">EN</a><a href="/nundor/ru/" lang="ru">RU</a><a href="/nundor/hy/" lang="hy">ՀԱՅ</a></div>
+    <a class="btn btn--gold btn--sm nav__cta" href="/nundor/#get">Get the game</a>
+    <button class="burger" id="burger" aria-label="Open menu" data-open="Open menu" data-close="Close menu" aria-expanded="false" aria-controls="navlinks"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+
+<main id="main">
+
+<section class="hero">
+  <video class="hero__video" autoplay muted loop playsinline poster="/nundor/img/hero.jpg" aria-hidden="true">
+    <source src="/nundor/media/hero.mp4" type="video/mp4">
+  </video>
+  <div class="hero__shade"></div>
+  <div class="hero__in">
+    <img class="hero__icon" src="/nundor/img/icon.png" alt="Nundor app icon" width="112" height="112">
+    <h1 class="title">NUNDOR</h1>
+    <p class="hero__kicker">War strategy</p>
+    <p class="hero__lead">Build your town, train an army, send spies into the fog and take the enemy banners. One battle, 5 to 10 minutes, every choice on the map matters.</p>
+    <div class="hero__actions">
+      <a class="store" href="/nundor/#get" aria-label="Coming soon on the App Store">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.97-3.46-1.07-1.57-2.74-1.78-3.330-1.8-1.42-.15-2.77.83-3.49.83-.72 0-1.83-.81-3.01-.79-1.55.02-2.98.9-3.78 2.29-1.61 2.8-.41 6.94 1.16 9.21.77 1.11 1.68 2.36 2.88 2.31 1.16-.05 1.59-.75 2.99-.75 1.39 0 1.79.75 3.01.73 1.24-.02 2.03-1.13 2.79-2.25.88-1.29 1.24-2.53 1.26-2.6-.03-.01-2.42-.93-2.45-3.69zM14.1 5.86c.64-.77 1.07-1.85.95-2.92-.92.04-2.03.61-2.69 1.380-.59.68-1.1 1.77-.96 2.82 1.02.08 2.07-.52 2.7-1.28z"/></svg>
+  <span><small>Coming soon on the</small>App Store</span>
+</a>
+
+      <button class="btn btn--ghost" data-film="cartoon"><span class="play" aria-hidden="true"></span>Watch the cartoon</button>
+    </div>
+  </div>
+  <a class="hero__down" href="#facts" aria-label="Scroll down"></a>
+</section>
+
+<section class="facts" id="facts" aria-label="The game in numbers">
+  <div class="facts__in">
+    <div class="fact reveal"><b>5–10</b><span>minutes a battle</span></div>
+    <div class="fact reveal"><b>5</b><span>troop types</span></div>
+    <div class="fact reveal"><b>1–4</b><span>players online</span></div>
+    <div class="fact reveal"><b>6</b><span>languages in the game</span></div>
+  </div>
+</section>
+
+<section class="section section--dark" id="play">
+  <div class="wrap">
+    <p class="eyebrow reveal">Play now</p>
+    <h2 class="h2 reveal">A small battle, right here</h2>
+    <p class="lead reveal">Two castles, six villages, one river. Take the villages, then the enemy castle. This is a small web version of the war; the game itself is much bigger.</p>
+    <div class="battle reveal" data-battle data-img="/nundor/img/battle/">
+  <div class="battle__stage">
+    <canvas class="battle__cv" width="1000" height="800" role="img" aria-label="Battle map: your castle bottom left, the enemy castle top right"></canvas>
+    <span class="battle__tag" data-tag>Demo: the computer plays both sides</span>
+    <div class="battle__over" data-start><button type="button" class="btn btn--gold battle__go" data-play><i class="battle__tri" aria-hidden="true"></i>Play</button></div>
+    <div class="battle__over battle__over--end" data-endbox hidden>
+      <p class="battle__result" data-result></p>
+      <p class="battle__resp" data-result-p></p>
+      <div class="battle__row"><button type="button" class="btn btn--ghost" data-play>Play again</button><a class="btn btn--gold" href="/nundor/#get">Get the game</a></div>
+    </div>
+  </div>
+  <div class="battle__side">
+    <p class="battle__hint" role="status" aria-live="polite" data-hint>The computer is playing. Press Play to command the teal army yourself.</p>
+    <div class="battle__bar" data-bar hidden>
+      <div class="battle__grp" data-train>
+        <span class="battle__lbl">This town trains</span>
+        <div class="battle__btns">
+          <button type="button" class="battle__chip" data-type="s" aria-pressed="false" disabled><img src="/nundor/img/node_spear.webp" alt="" width="240" height="240">Spearmen</button>
+          <button type="button" class="battle__chip" data-type="a" aria-pressed="false" disabled><img src="/nundor/img/node_archer.webp" alt="" width="240" height="240">Archers</button>
+          <button type="button" class="battle__chip" data-type="c" aria-pressed="false" disabled><img src="/nundor/img/node_cav.webp" alt="" width="240" height="240">Cavalry</button>
+        </div>
+      </div>
+      <div class="battle__grp">
+        <span class="battle__lbl">Send</span>
+        <div class="battle__btns"><button type="button" class="battle__chip" data-send="half" aria-pressed="true">Half</button><button type="button" class="battle__chip" data-send="all" aria-pressed="false">All</button></div>
+      </div>
+      <div class="battle__grp">
+        <div class="battle__btns"><button type="button" class="battle__chip battle__chip--auto" data-auto aria-pressed="false">Auto play</button><button type="button" class="battle__chip" data-play>Start again</button><button type="button" class="battle__chip" data-demo>Watch the demo</button></div>
+      </div>
+    </div>
+    <ul class="battle__rules">
+      <li>Towns train new soldiers all the time. More towns, a bigger army.</li>
+      <li>Spearmen beat cavalry, cavalry beats archers, archers beat spearmen.</li>
+      <li>Walls help the defenders. Bring more men than you think you need.</li>
+    </ul>
+  </div>
+  <div hidden data-txt>
+    <i data-k="h_demo">The computer is playing. Press Play to command the teal army yourself.</i><i data-k="h_select">Tap your castle (teal) to choose it.</i><i data-k="h_send">Now tap a town to send the army there. You can also drag.</i><i data-k="h_goal">Take villages to grow, then take the red castle.</i><i data-k="h_auto">Auto play is on: the computer commands your army. Turn it off to take over.</i>
+    <i data-k="win">Victory!</i><i data-k="lose">Defeat</i><i data-k="win_p">The red castle is yours. The real war has bigger maps, spies, walls and friends.</i><i data-k="lose_p">Your castle fell. Take more villages first, and train the troops that beat the enemy's.</i>
+  </div>
+</div>
+<script src="/nundor/js/battle-map.js?v=9bccc5df" defer></script>
+<script src="/nundor/js/battle.js?v=9bccc5df" defer></script>
+
+  </div>
+</section>
+
+<section class="section" id="battle">
+  <div class="wrap">
+    <p class="eyebrow reveal">One battle, start to finish</p>
+    <h2 class="h2 reveal">A whole war fits in your coffee break</h2>
+
+    <article class="step reveal">
+      <div class="step__media"><img src="/nundor/img/army.jpg" alt="Soldiers training at the barracks in your capital" loading="lazy" width="1200" height="627"></div>
+      <div class="step__text"><span class="step__num">1</span><h3>Build first</h3><p>Your capital needs gold, food and people before it can feed an army. Build mines, farms, houses and barracks, then grow every city you take.</p></div>
+    </article>
+    <article class="step step--flip reveal">
+      <div class="step__media"><img src="/nundor/img/spy.jpg" alt="A spy dressed as a bush walking into the fog of war" loading="lazy" width="1200" height="627"></div>
+      <div class="step__text"><span class="step__num">2</span><h3>Look before you leap</h3><p>Fog of war hides every army you have not scouted. Send a spy into the fog, send raiders to burn the enemy’s food, hire mercenaries when you are short of men.</p></div>
+    </article>
+    <article class="step reveal">
+      <div class="step__media"><img src="/nundor/img/ambush.jpg" alt="An ambush from the forest on an enemy column" loading="lazy" width="1200" height="627"></div>
+      <div class="step__text"><span class="step__num">3</span><h3>Use the land</h3><p>Rivers, bridges and forests are real. Hide in the trees, ambush the long column, march quietly at night when the enemy cannot see you coming.</p></div>
+    </article>
+    <article class="step step--flip reveal">
+      <div class="step__media"><img src="/nundor/img/siege.jpg" alt="A castle wall breaking under a siege" loading="lazy" width="1200" height="627"></div>
+      <div class="step__text"><span class="step__num">4</span><h3>Take the banner</h3><p>Rams break gates, catapults bring down towers. Take the enemy capital and the whole valley turns your colour.</p></div>
+    </article>
+    <p class="more reveal"><a class="btn btn--ghost" href="/nundor/how-to-play.html">Full guide: how to play <span aria-hidden="true">→</span></a></p>
+  </div>
+</section>
+
+<section class="section section--dark" id="troops">
+  <div class="wrap troops">
+    <div class="troops__text">
+      <p class="eyebrow reveal">Troops</p>
+      <h2 class="h2 reveal">Everyone beats someone</h2>
+      <p class="lead reveal">Five kinds of troops, and no single one wins alone. Read the enemy army, then send the troops that beat it.</p>
+      <ul class="tlist">
+        <li class="reveal"><i class="dot dot--spear"></i><b>Spearmen</b> stop cavalry</li>
+        <li class="reveal"><i class="dot dot--horse"></i><b>Cavalry</b> catch archers</li>
+        <li class="reveal"><i class="dot dot--bow"></i><b>Archers</b> shoot spearmen</li>
+        <li class="reveal"><i class="dot dot--ram"></i><b>Siege Rams</b> break walls and gates</li>
+        <li class="reveal"><i class="dot dot--cat"></i><b>Catapults</b> hit armies and walls from far away</li>
+      </ul>
+    </div>
+    <div class="cycle reveal" aria-hidden="true">
+  <svg viewBox="0 0 400 380">
+    <defs>
+      <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#f3c24e"/></marker>
+      <clipPath id="nc"><circle r="60.5"/></clipPath>
+      <linearGradient id="ng" x1="0" y1="0" x2="0" y2="1"><stop offset=".42" stop-color="#0d1424" stop-opacity="0"/><stop offset=".72" stop-color="#0d1424" stop-opacity=".88"/></linearGradient>
+    </defs>
+    <path class="cycle__arc" d="M232 82 Q330 120 318 238" marker-end="url(#ar)"/>
+    <path class="cycle__arc" d="M268 300 Q200 350 132 300" marker-end="url(#ar)"/>
+    <path class="cycle__arc" d="M82 238 Q70 120 168 82" marker-end="url(#ar)"/>
+    <g class="node node--spear" transform="translate(200 62)"><circle r="62"/><image href="/nundor/img/node_spear.webp" x="-60.5" y="-66" width="121" height="121" clip-path="url(#nc)"/><circle class="node__sh" r="60.5"/><text y="25">Spearmen</text><text class="s" y="41">stop cavalry</text></g>
+    <g class="node node--horse" transform="translate(314 286)"><circle r="62"/><image href="/nundor/img/node_cav.webp" x="-60.5" y="-66" width="121" height="121" clip-path="url(#nc)"/><circle class="node__sh" r="60.5"/><text y="25">Cavalry</text><text class="s" y="41">catch archers</text></g>
+    <g class="node node--bow" transform="translate(86 286)"><circle r="62"/><image href="/nundor/img/node_archer.webp" x="-60.5" y="-66" width="121" height="121" clip-path="url(#nc)"/><circle class="node__sh" r="60.5"/><text y="25">Archers</text><text class="s" y="41">shoot spears</text></g>
+  </svg>
+</div>
+
+  </div>
+  <div class="wrap">
+    <div class="duel reveal" data-duel>
+  <div class="duel__head">
+    <div>
+      <p class="eyebrow">Try it</p>
+      <h3 class="duel__h">Who do you send?</h3>
+      <p class="duel__p">The enemy picks its troops. You pick the ones that beat them. Five rounds.</p>
+    </div>
+    <div class="duel__prog">
+      <span class="duel__round" data-round></span>
+      <ol class="duel__dots" aria-hidden="true"><li></li><li></li><li></li><li></li><li></li></ol>
+    </div>
+  </div>
+  <div class="duel__board" data-board>
+    <div class="duel__enemy">
+      <p class="duel__tag duel__tag--red">The enemy sends</p>
+      <span class="duel__pic" data-enemy-pic><img data-enemy-img src="/nundor/img/node_cav_red.webp" alt="" width="240" height="240"></span>
+      <p class="duel__name" data-enemy-name>Cavalry</p>
+      <p class="duel__note" data-enemy-note>a fast charge</p>
+    </div>
+    <div class="duel__vs" aria-hidden="true">VS</div>
+    <div class="duel__you">
+      <p class="duel__tag">Your move</p>
+      <div class="duel__opts">
+        <button type="button" class="duel__opt" data-pick="spear"><span class="duel__pic"><img src="/nundor/img/node_spear.webp" alt="" width="240" height="240"></span><b>Spearmen</b></button>
+        <button type="button" class="duel__opt" data-pick="archer"><span class="duel__pic"><img src="/nundor/img/node_archer.webp" alt="" width="240" height="240"></span><b>Archers</b></button>
+        <button type="button" class="duel__opt" data-pick="cav"><span class="duel__pic"><img src="/nundor/img/node_cav.webp" alt="" width="240" height="240"></span><b>Cavalry</b></button>
+        <button type="button" class="duel__opt" data-pick="ram"><span class="duel__pic"><img src="/nundor/img/node_ram.webp" alt="" width="240" height="240"></span><b>Siege Rams</b></button>
+        <button type="button" class="duel__opt" data-pick="spy"><span class="duel__pic"><img src="/nundor/img/node_spy.webp" alt="" width="240" height="240"></span><b>Spies</b></button>
+      </div>
+      <p class="duel__msg" role="status" aria-live="polite" data-msg>Tap the troops you would send.</p>
+      <div class="duel__actions"><button type="button" class="btn btn--gold" data-next hidden>Next round</button></div>
+    </div>
+  </div>
+  <div class="duel__end" data-end hidden>
+    <p class="duel__score" data-score></p>
+    <p class="duel__verdict" data-verdict></p>
+    <div class="duel__actions"><button type="button" class="btn btn--ghost" data-again>Play again</button><a class="btn btn--gold" href="/nundor/#get">Get the game</a></div>
+  </div>
+  <div hidden data-txt>
+    <i data-k="round">Round</i><i data-k="start">Tap the troops you would send.</i><i data-k="next">Next round</i><i data-k="last">See the result</i>
+    <i data-k="name_spear">Spearmen</i><i data-k="name_archer">Archers</i><i data-k="name_cav">Cavalry</i><i data-k="name_wall">A walled city</i><i data-k="name_barb">Barbarians</i>
+    <i data-k="note_spear">a wall of spears</i><i data-k="note_archer">arrows from far away</i><i data-k="note_cav">a fast charge</i><i data-k="note_wall">the enemy hides behind its walls</i><i data-k="note_barb">a free village in the fog</i>
+    <i data-k="ok_spear">Right! Archers shoot spearmen down before they come close.</i><i data-k="ok_archer">Right! Cavalry catches archers in the open.</i><i data-k="ok_cav">Right! Spearmen stop a cavalry charge.</i><i data-k="ok_wall">Right! Siege rams break walls and gates fast.</i><i data-k="ok_barb">Right! A spy clears the fog and shows who guards the village.</i>
+    <i data-k="no_spear">Not this time. Archers beat spearmen.</i><i data-k="no_archer">Not this time. Cavalry beats archers.</i><i data-k="no_cav">Not this time. Spearmen beat cavalry.</i><i data-k="no_wall">Not this time. Walls fall to siege rams.</i><i data-k="no_barb">Not this time. Send a spy first: it shows who guards the village.</i>
+    <i data-k="score">{n} of 5 battles won</i><i data-k="v_hi">A born commander. The valley is waiting.</i><i data-k="v_mid">Not bad. One more try and the valley is yours.</i><i data-k="v_lo">The valley is hard. Look at the troop circle and try again.</i>
+  </div>
+</div>
+
+  </div>
+</section>
+
+<section class="section" id="modes">
+  <div class="wrap">
+    <p class="eyebrow reveal">Play how you like</p>
+    <h2 class="h2 reveal">Offline on the train, online with friends</h2>
+    <div class="modes">
+      <article class="mode reveal"><img src="/nundor/img/map.jpg" alt="" loading="lazy"><div class="mode__body"><span class="tag">Offline</span><h3>Conquest</h3><p>The whole map against bots. Take every capital.</p></div></article>
+      <article class="mode reveal"><img src="/nundor/img/castle.jpg" alt="" loading="lazy"><div class="mode__body"><span class="tag">Offline</span><h3>Campaign</h3><p>Eight missions, each with its own trick to learn.</p></div></article>
+      <article class="mode reveal"><img src="/nundor/img/village.jpg" alt="" loading="lazy"><div class="mode__body"><span class="tag">Offline</span><h3>Defense</h3><p>Hold your walls against wave after wave.</p></div></article>
+      <article class="mode reveal"><img src="/nundor/img/rams.jpg" alt="" loading="lazy"><div class="mode__body"><span class="tag">Offline</span><h3>Daily and Quick</h3><p>The same daily map for everyone, or a 3-minute quick battle.</p></div></article>
+      <article class="mode mode--wide reveal"><img src="/nundor/img/raid.jpg" alt="" loading="lazy"><div class="mode__body"><span class="tag tag--teal">Online</span><h3>1 vs 1, 2 vs 2 or four players</h3><p>Invite friends by name or play anyone. Quick Match fills empty seats with bots, so a battle always starts. Make your own rules: teams, map size, fog, night. Climb the weekly and all-time TOP.</p></div></article>
+    </div>
+    <p class="more reveal"><a class="btn btn--ghost" href="/nundor/modes.html">All modes <span aria-hidden="true">→</span></a></p>
+  </div>
+</section>
+
+<section class="section section--dark" id="films">
+  <div class="wrap">
+    <p class="eyebrow reveal">Films</p>
+    <h2 class="h2 reveal">Cartoons starring the game’s own heroes</h2>
+    <p class="lead reveal">Short stories played by the same soldiers, spies and rams you command in the game.</p>
+    <div class="films">
+      <button class="film reveal" data-film="cartoon"><img src="/nundor/img/poster_cartoon.jpg" alt="" loading="lazy"><video class="film__prev" data-src="/nundor/media/prev_cartoon.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="film__play"></span><span class="film__cap"><b>How to take a castle</b><small>0:43</small></span></button>
+      <button class="film reveal" data-film="boss"><img src="/nundor/img/poster_boss.jpg" alt="" loading="lazy"><video class="film__prev" data-src="/nundor/media/prev_boss.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="film__play"></span><span class="film__cap"><b>You are the Boss</b><small>0:41</small></span></button>
+      <button class="film reveal" data-film="battle"><img src="/nundor/img/poster_battle.jpg" alt="" loading="lazy"><video class="film__prev" data-src="/nundor/media/prev_battle.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="film__play"></span><span class="film__cap"><b>One battle, start to finish</b><small>0:44</small></span></button>
+      <button class="film reveal" data-film="friends"><img src="/nundor/img/poster_friends.jpg" alt="" loading="lazy"><video class="film__prev" data-src="/nundor/media/prev_friends.mp4" muted loop playsinline preload="none" aria-hidden="true"></video><span class="film__play"></span><span class="film__cap"><b>Best friends</b><small>0:35</small></span></button>
+    </div>
+    <p class="note reveal">The films are in English. Turn the sound on.</p>
+  </div>
+</section>
+
+
+<section class="section" id="fair">
+  <div class="wrap fair">
+    <div class="fair__shot reveal"><img src="/nundor/img/shot_armory.jpg" alt="The Armory screen in the game: emblems, Season 1 pass, Commander pack and tips" loading="lazy"></div>
+    <div class="fair__text">
+      <p class="eyebrow reveal">Fair and friendly</p>
+      <h2 class="h2 reveal">No pay-to-win. Ever.</h2>
+      <ul class="checks">
+        <li class="reveal">The game is free. Troops and strength are never sold for money.</li>
+        <li class="reveal">Optional purchases: looks, the Sea Kingdoms map, or a tip to say thanks.</li>
+        <li class="reveal">Video ads are optional and give bonus crowns. One purchase removes the ads between battles.</li>
+        <li class="reveal">Report and block players. Delete your online account from Settings at any time.</li>
+      </ul>
+      <p class="more more--left reveal"><a class="btn btn--ghost" href="/nundor/armoury.html">See the Armoury <span aria-hidden="true">→</span></a></p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--dark" id="faq">
+  <div class="wrap wrap--narrow">
+    <p class="eyebrow reveal">FAQ</p>
+    <h2 class="h2 reveal">Questions</h2>
+    <div class="faq">
+      <details class="reveal"><summary>Is Nundor free?</summary><p>Yes. You can play every mode for free. Optional purchases are looks, the Sea Kingdoms map, playing without ads, or a tip to say thanks to the developer.</p></details>
+      <details class="reveal"><summary>Does it work without internet?</summary><p>Yes. The lesson, Conquest, Campaign, Defense, Daily and Quick battles all work offline against bots. You need the internet only for online battles and the TOP.</p></details>
+      <details class="reveal"><summary>Do I need an account to play online?</summary><p>No sign-up and no password. You pick a commander name and play. You can delete your online data from Settings at any time.</p></details>
+      <details class="reveal"><summary>How long is a battle?</summary><p>Most battles take 5 to 10 minutes. A Quick battle takes about 3 minutes.</p></details>
+      <details class="reveal"><summary>Which languages?</summary><p>The game speaks English, Armenian, Russian, Spanish, Portuguese and German. This website is in English, Russian and Armenian.</p></details>
+      <details class="reveal"><summary>Can I play with friends?</summary><p>Yes: 1 vs 1, 2 vs 2 or four players. Add friends by name, invite them to your room, or use Quick Match. Empty seats are filled with bots, so a battle always starts.</p></details>
+      <details class="reveal"><summary>When is it out? Is there an Android version?</summary><p>Nundor is coming to iPhone first. An Android version on Google Play is planned after that.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="get" id="get">
+  <div class="get__in reveal">
+    <img src="/nundor/img/icon.png" alt="" width="96" height="96">
+    <h2 class="title title--sm">Take the banner</h2>
+    <p>Hold the valley. Coming soon to iPhone.</p>
+    <a class="store" href="/nundor/#get" aria-label="Coming soon on the App Store">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.97-3.46-1.07-1.57-2.74-1.78-3.330-1.8-1.42-.15-2.77.83-3.49.83-.72 0-1.83-.81-3.01-.79-1.55.02-2.98.9-3.78 2.29-1.61 2.8-.41 6.94 1.16 9.21.77 1.11 1.68 2.36 2.88 2.31 1.16-.05 1.59-.75 2.99-.75 1.39 0 1.79.75 3.01.73 1.24-.02 2.03-1.13 2.79-2.25.88-1.29 1.24-2.53 1.26-2.6-.03-.01-2.42-.93-2.45-3.69zM14.1 5.86c.64-.77 1.07-1.85.95-2.92-.92.04-2.03.61-2.69 1.380-.59.68-1.1 1.77-.96 2.82 1.02.08 2.07-.52 2.7-1.28z"/></svg>
+  <span><small>Coming soon on the</small>App Store</span>
+</a>
+
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot__in">
+    <div class="foot__col foot__col--brand">
+      <div class="foot__brand"><img src="/nundor/img/icon.png" alt="" width="36" height="36"> Nundor: War Strategy</div>
+      <p class="foot__tag">A real-time war strategy game for iPhone. Build. Hide. Conquer.</p>
+      <div class="langs langs--foot"><a href="/nundor/" lang="en" aria-current="true">EN</a><a href="/nundor/ru/" lang="ru">RU</a><a href="/nundor/hy/" lang="hy">ՀԱՅ</a></div>
+    </div>
+    <nav class="foot__col" aria-label="The game">
+      <b>The game</b>
+      <a href="/nundor/how-to-play.html">How to play</a>
+      <a href="/nundor/modes.html">Modes</a>
+      <a href="/nundor/armoury.html">Armoury</a>
+      <a href="/nundor/#films">Films</a>
+    </nav>
+    <nav class="foot__col" aria-label="Help">
+      <b>Help</b>
+      <a href="/nundor/support.html">Support</a>
+      <a href="/nundor/privacy.html">Privacy</a>
+      <a href="/nundor/terms.html">Terms</a>
+      <a href="/nundor/delete-account.html">Delete account</a>
+    </nav>
+  </div>
+  <p class="foot__copy">© 2026 Zestbyte Games. All rights reserved. App Store and iPhone are trademarks of Apple Inc.</p>
+</footer>
+<script src="/nundor/js/site.js?v=9bccc5df" defer></script>
+
+
+<dialog class="player" id="player" aria-label="Film">
+  <button class="player__x" id="playerClose" aria-label="Close film">×</button>
+  <video id="playerVideo" controls playsinline preload="none"></video>
+</dialog>
+</body>
+</html>

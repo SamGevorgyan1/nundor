@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://samgevorgyan1.github.io/nundor/sitemap.xml
